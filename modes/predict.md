@@ -31,3 +31,24 @@ On the review date, grade each claim hit, partial, or miss, with cited evidence.
 ## Lenses
 
 Status inversion, human premium, portfolio careers, corporate influencer, working manager, reputation proof.
+
+## Unhinged set
+
+Permission frame: safe first, unhinged second. Publish the safe set first to earn credibility, then the unhinged set with low evidence labeled up front.
+
+0 to 6s: I already shared what I actually think will happen.
+6 to 13s: Now the unhinged ones. Low evidence, but plausible in the next year.
+
+For each prediction:
+
+1. Number plus bold claim as on-screen title.
+2. Concrete scenario with a number.
+3. Proof token: screenshot, headline, funding, or guest clip.
+4. Consequence: This breaks [compensation / hiring / headcount / pricing].
+
+Close:
+
+I am less willing to stake my reputation on these.
+Which ones do you think we will actually see?
+
+A proof token is not proof. It shows a signal exists, not that the prediction will happen. Falsifier, confidence, and review date are still required for every unhinged claim, and grading still runs hit, partial, or miss. Full template: `docs/predictions.md`.

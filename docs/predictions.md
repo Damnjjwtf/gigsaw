@@ -171,3 +171,29 @@ Save this. On [review date] every claim above gets graded hit, partial, or miss,
 ## Smallest test
 
 Publish three predictions for 2027, not nine. One reputation over resume, one human premium, one portfolio career. Date them, set confidence, name falsifiers, set a Dec 2027 review date, and share the page once. If nobody saves, argues, or returns, the format needs a sharper hook, not more predictions.
+
+## Unhinged Predictions Template
+
+Permission frame: safe first, unhinged second. The safe set earns credibility. The unhinged set gets permission to swing. Low evidence is labeled up front, not hidden.
+
+0 to 6s: I already shared what I actually think will happen.
+6 to 13s: Now the unhinged ones. Low evidence, but plausible in the next year.
+
+For each prediction:
+
+1. Number plus bold claim as on-screen title.
+2. Concrete scenario with a number.
+3. Proof token: screenshot, headline, funding, or guest clip.
+4. Consequence: This breaks [compensation / hiring / headcount / pricing].
+
+Close:
+
+I am less willing to stake my reputation on these.
+Which ones do you think we will actually see?
+
+Rules:
+
+- A proof token is not proof. A screenshot, headline, funding announcement, or guest clip shows a signal exists. It does not prove the prediction will happen.
+- Falsifier and review date are still required for every unhinged claim. Unhinged lowers the evidence bar for publishing. It does not lower the bar for grading.
+- State confidence before the outcome, even when confidence is low.
+- Grade unhinged claims hit, partial, or miss on the review date, same as safe claims. The label protects reputation only if the scorecard stays public.
